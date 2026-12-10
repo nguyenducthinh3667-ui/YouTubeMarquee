@@ -1,7 +1,5 @@
 # YouTube Marquee
 
-![Font Preview](https://www.sharptype.co/_next/image?url=https%3A%2F%2Fdcym8fthxf5uu.cloudfront.net%2Fimages%2F84e7e84ecc6d0d0af6f1e6d0c643e2e4.jpg&w=3840&q=75))
-
 **An experimental typeface designed for YouTube.**
 
 YouTube Marquee is an experimental typeface reportedly introduced in late 2026 for video titles on YouTube's desktop watch pages.
