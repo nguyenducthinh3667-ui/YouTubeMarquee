@@ -1,6 +1,6 @@
 # YouTube Marquee
 
-![Font Preview](./assets/preview.png)
+![Font Preview](https://www.sharptype.co/_next/image?url=https%3A%2F%2Fdcym8fthxf5uu.cloudfront.net%2Fimages%2F84e7e84ecc6d0d0af6f1e6d0c643e2e4.jpg&w=3840&q=75))
 
 **An experimental typeface designed for YouTube.**
 
@@ -30,7 +30,7 @@ Its distinctive typography gives video titles a bold, expressive, and modern vis
 
 ## Preview
 
-![Typography Showcase](./assets/showcase.png)
+![Typography Showcase](https://designcompass.org/wp-content/uploads/2026/01/youtube-display-14-819x1024.jpg)
 
 ## Usage
 
